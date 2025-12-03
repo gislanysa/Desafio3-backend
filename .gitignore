@@ -1,0 +1,16 @@
+# Dependêncies
+node_modules/
+
+# Arquivos de Build
+dist/
+build/
+
+# Variáveis de Ambiente
+.env
+
+# Logs e arquivos de sistema do Mac
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
